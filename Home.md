@@ -1,1 +1,3 @@
-Welcome to the karbot_ws wiki!
+The aim of this project is to develop a mobile robot courier capable of transporting medical specimens around a hospital environment, where the robot is capable of dynamic obstacle- avoidance, having a job-scheduling system to allow fulfillment of job requests based on priority with little or no supervision, and ensuring an efficient and secure two-way communication system between hospital staffs and robot, while maintaining minimal physical contact.
+
+This wiki page consists of the karbot_ws repository.
